@@ -1,12 +1,30 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>netstandard2.0</TargetFrameworks>
-    <!-- ;netstandard2.1;net10.0 -->
+    <TargetFrameworks>netstandard2.0;netstandard2.1;net10.0</TargetFrameworks>
     <LangVersion>10.0</LangVersion>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Mittons.QrCode</PackageId>
+    <PackageVersion>0.1.0</PackageVersion>
+    <Authors>Kenneth Mitton</Authors>
+    <Description>Provides QR Code generation with a few dependencies as possible.</Description>
+    <Copyright>Copyright (c) Kenneth Mitton 2026</Copyright>
+    <PackageProjectUrl>https://github.com/ktmitton/Mittons.QrCode</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ktmitton/Mittons.QrCode</RepositoryUrl>
+    <RespositoryType>git</RespositoryType>
+    <PackageTags>qr,qrcode</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <IsPackable>true</IsPackable>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\"/>
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="System.IO.Compression" Version="4.3.0" />
