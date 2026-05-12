@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mittons.QrCode.Test/Mittons.QrCode.Test.csproj" />
+    <Project Path="src/Mittons.QrCode/Mittons.QrCode.csproj" />
+  </Folder>
+</Solution>
