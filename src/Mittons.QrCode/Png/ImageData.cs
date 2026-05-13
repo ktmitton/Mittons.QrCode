@@ -51,7 +51,7 @@ namespace Mittons.QrCode.Png
             }
         }
 
-        public void Write(MemoryStream stream, CancellationToken cancellationToken = default)
+        public void Write(MemoryStream stream)
         {
             var startPosition = stream.Position;
 
